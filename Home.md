@@ -24,5 +24,5 @@ If you want to try and run the project from your local device, open http://127.0
 **NPM**     : 2306220753<br>
 **Kelas**   : PBP F
 
-| [Tugas 2](https://github.com/hyvos07/celestia/wiki/Tugas-2) | [Tugas 3](https://github.com/hyvos07/celestia/wiki/Tugas-3) |
-|-|-|
+| [Tugas 2](https://github.com/hyvos07/celestia/wiki/Tugas-2) | [Tugas 3](https://github.com/hyvos07/celestia/wiki/Tugas-3) | [Tugas 4](https://github.com/hyvos07/celestia/wiki/Tugas-4) | [Tugas 5](https://github.com/hyvos07/celestia/wiki/Tugas-5) |
+|-|-|-|-|
